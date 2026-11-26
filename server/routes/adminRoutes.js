@@ -1,7 +1,8 @@
 import {Router} from "express"
 import { authorizedRoles, authToken } from "../middlewares/authMiddleware.js";
-import { getActivity, getAllUsers, getAllVisitors, getDashboard, getUser, getVisitor, registerUser, updateUser, updateUserStatus } from "../controllers/adminController.js";
-
+import { getActivity, getAllUsers, getDashboard, getUser, getVisitor, updateUser, updateUserStatus } from "../controllers/adminController.js";
+import { getAllVisitors } from "../controllers/serviceController.js";
+import { registerUser } from "../controllers/AuthController.js";
 
 const adminRouter = Router();
 
